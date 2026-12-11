@@ -1,0 +1,235 @@
+/* ==========================================================================
+   ARCA — COMPLETE UNIFIED STYLESHEET
+   1. Login Page: Untouched lilies + feathered top edge + creator colophon footer
+   2. Welcome Page: No dust, delicate gold/rose line-art doodles, crisp navbar,
+      generous bottom scroll clearance & Beta footer
+   ========================================================================== */
+
+/* 1. FEATHER TOP SEAM OF LOGIN LILY BACKDROP ONLY */
+.visual-panel .botanical-image {
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.38) 12%,
+    rgba(0, 0, 0, 0.88) 26%,
+    #000000 42%,
+    #000000 100%
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.38) 12%,
+    rgba(0, 0, 0, 0.88) 26%,
+    #000000 42%,
+    #000000 100%
+  );
+}
+
+/* 2. REMOVE SANCTUARY GLASS LILY BLOCKS & KEEP TOP NAV CRISP */
+.sanctuary-glass-lily,
+.sanctuary-glass-lily-left,
+.sanctuary-glass-lily-right,
+.sanctuary-dust {
+  display: none !important;
+}
+
+.sanctuary-nav {
+  position: relative !important;
+  z-index: 60 !important;
+  opacity: 1 !important;
+  filter: none !important;
+  background: rgba(9, 8, 10, 0.88) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(238, 180, 192, 0.1) !important;
+}
+
+/* Generous bottom breathing room so the Beta footer sits well above the viewport edge */
+.sanctuary-scroll {
+  overflow-y: auto !important;
+  padding-bottom: 130px !important;
+}
+
+/* 3. WELCOME PAGE — DELICATE NOCTURNAL & BOTANICAL LINE-ART DOODLES */
+.sanctuary-fixed-art {
+  position: fixed !important;
+  inset: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+  z-index: 2 !important;
+}
+
+.sanctuary-doodles-canvas {
+  width: 100%;
+  height: 100%;
+  opacity: 0.9;
+}
+
+.doodle-stroke-gold {
+  stroke: rgba(212, 163, 106, 0.22);
+  stroke-width: 1.15;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.doodle-stroke-rose {
+  stroke: rgba(238, 180, 192, 0.17);
+  stroke-width: 1.1;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.doodle-wire {
+  stroke: rgba(212, 163, 106, 0.14);
+  stroke-width: 1.1;
+  fill: none;
+}
+
+/* 4. WELCOME PAGE — POETIC BETA PHASE COLOPHON FOOTER */
+.arca-sanctuary-beta-footer {
+  position: relative;
+  z-index: 20;
+  max-width: 680px;
+  margin: 68px auto 32px;
+  padding: 32px 24px 20px;
+  text-align: center;
+  animation: arcaBetaFade 900ms cubic-bezier(0.22, 1, 0.36, 1) 420ms both;
+}
+
+.arca-beta-filament {
+  display: block;
+  width: min(260px, 65%);
+  height: 1px;
+  margin: 0 auto 20px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 163, 106, 0.55),
+    transparent
+  );
+}
+
+.arca-beta-badge {
+  margin: 0 0 12px;
+  font-family: "Inter", sans-serif !important;
+  font-size: 0.65rem !important;
+  letter-spacing: 0.28em !important;
+  text-transform: uppercase !important;
+  color: #d4a36a !important;
+}
+
+.arca-beta-badge::before {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 10px;
+  vertical-align: middle;
+  border-radius: 50%;
+  background-color: #d4a36a;
+  box-shadow: 0 0 10px rgba(212, 163, 106, 0.8);
+  animation: arcaBetaPulse 3.2s ease-in-out infinite alternate;
+}
+
+.arca-beta-copy {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-style: italic !important;
+  font-size: 1.04rem !important;
+  line-height: 1.7;
+  color: rgba(244, 239, 241, 0.6) !important;
+}
+
+@keyframes arcaBetaFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes arcaBetaPulse {
+  from {
+    opacity: 0.45;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+/* 5. LOGIN / LANDING PAGE — CREATOR SIGNATURE FOOTER COLOPHON */
+.site-footer {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 40px 24px 56px !important;
+  background: #09080a !important;
+  border-top: 1px solid rgba(238, 180, 192, 0.08) !important;
+  text-align: center !important;
+}
+
+.arca-creator-colophon {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.arca-colophon-filament {
+  display: block;
+  width: min(280px, 60%);
+  height: 1px;
+  margin: 0 auto 22px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(212, 163, 106, 0.58),
+    transparent
+  );
+}
+
+.arca-colophon-eyebrow {
+  margin: 0 0 10px;
+  font-family: "Inter", sans-serif !important;
+  font-size: 0.65rem !important;
+  letter-spacing: 0.28em !important;
+  text-transform: uppercase !important;
+  color: #d4a36a !important;
+}
+
+.arca-colophon-quote {
+  margin: 0 auto 18px;
+  max-width: 580px;
+  font-family: "Cormorant Garamond", Georgia, serif !important;
+  font-style: italic !important;
+  font-size: 1.08rem !important;
+  line-height: 1.65;
+  color: rgba(244, 239, 241, 0.66) !important;
+}
+
+.arca-colophon-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  font-family: "Inter", sans-serif !important;
+  font-size: 0.75rem !important;
+  letter-spacing: 0.04em;
+  color: rgba(244, 239, 241, 0.48) !important;
+}
+
+.arca-colophon-meta strong {
+  font-weight: 500;
+  color: #f3e4d0 !important;
+  letter-spacing: 0.03em;
+}
+
+.arca-colophon-meta i {
+  font-style: normal;
+  color: rgba(212, 163, 106, 0.6);
+}
